@@ -150,5 +150,5 @@ Codex hỗ trợ viết script tổng hợp số liệu đã ẩn danh và soạ
 | 4 | Bản chạy thử làm trọn lát cắt | `codebase/` · lệnh ở mục "Lệnh" |
 | 5 | Định nghĩa "tốt" + bộ câu thử | `data/DATA_CARD.md` · `eval/` |
 | 6 | Mô phỏng chi phí khi dùng thật | `cost/` |
-| 7 | Slide + demo + video dự phòng | `demo-slides.pdf` ở thư mục gốc · link video: chưa có link công khai (đầu việc Tuấn/Văn) |
+| 7 | Slide + demo + video dự phòng | `demo-slides.pdf` ở thư mục gốc · link video: [demo-video.mp4](https://github.com/leduong04/K5-Day15-L3A-TheBoys/blob/main/demo-video.mp4) |
 | + | *Bonus:* người dùng thử | `validation/log.md` |
